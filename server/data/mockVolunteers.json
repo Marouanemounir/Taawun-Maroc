@@ -1,0 +1,90 @@
+[
+    {
+        "name": "أحمد بنعلي",
+        "phone": "+212661234567",
+        "skills": [
+            "medical",
+            "first_aid"
+        ],
+        "latitude": 31.6295,
+        "longitude": -7.9811,
+        "location_name": "Marrakech"
+    },
+    {
+        "name": "Fatima Zahra",
+        "phone": "+212662345678",
+        "skills": [
+            "logistics",
+            "driver"
+        ],
+        "latitude": 33.5731,
+        "longitude": -7.5898,
+        "location_name": "Casablanca"
+    },
+    {
+        "name": "محمد أيت عمر",
+        "phone": "+212663456789",
+        "skills": [
+            "search_rescue",
+            "construction"
+        ],
+        "latitude": 31.2167,
+        "longitude": -8.2333,
+        "location_name": "Amizmiz"
+    },
+    {
+        "name": "Sarah Berrada",
+        "phone": "+212664567890",
+        "skills": [
+            "medical",
+            "nurse"
+        ],
+        "latitude": 31.6342,
+        "longitude": -8.0028,
+        "location_name": "Marrakech"
+    },
+    {
+        "name": "يوسف الحسني",
+        "phone": "+212665678901",
+        "skills": [
+            "driver",
+            "logistics"
+        ],
+        "latitude": 30.4200,
+        "longitude": -9.5987,
+        "location_name": "Agadir"
+    },
+    {
+        "name": "Khadija Amrani",
+        "phone": "+212666789012",
+        "skills": [
+            "translation",
+            "coordination"
+        ],
+        "latitude": 31.0500,
+        "longitude": -7.9000,
+        "location_name": "Al Haouz"
+    },
+    {
+        "name": "Omar Tazi",
+        "phone": "+212667890123",
+        "skills": [
+            "construction",
+            "engineer"
+        ],
+        "latitude": 33.9716,
+        "longitude": -6.8498,
+        "location_name": "Rabat"
+    },
+    {
+        "name": "عائشة المنصوري",
+        "phone": "+212668901234",
+        "skills": [
+            "cooking",
+            "general"
+        ],
+        "latitude": 31.5100,
+        "longitude": -8.0500,
+        "location_name": "Chichaoua"
+    }
+]
