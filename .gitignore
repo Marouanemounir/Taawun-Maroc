@@ -1,3 +1,6 @@
+# Demo script (keep locally, don't commit)
+DEMO_SCRIPT.md
+
 # Dependencies
 node_modules/
 .pnp
