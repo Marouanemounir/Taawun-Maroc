@@ -2,7 +2,7 @@
 
 **Multi-Agent AI Humanitarian Coordination Platform for Post-Disaster Relief in Morocco**
 
-[![Gemini API](https://img.shields.io/badge/Gemini-2.0_Flash-4285F4?logo=google&logoColor=white)](https://ai.google.dev/)
+[![Gemini API](https://img.shields.io/badge/Gemini-3.0_Flash-4285F4?logo=google&logoColor=white)](https://ai.google.dev/)
 [![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white)](https://react.dev/)
 [![Node.js](https://img.shields.io/badge/Node.js-20+-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
 
